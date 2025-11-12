@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nanduu's Bakery — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🍰 Nanduu's Bakery</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="cart.html" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Fresh. Homemade. Delicious.</h1>
+        <p>Warm cakes, buttery cookies and pastries baked with love — order online or pick up today!</p>
+        <div class="hero-actions">
+          <button onclick="location.href='menu.html'">See Menu</button>
+          <button class="outline" onclick="location.href='menu.html'">Order Now</button>
+        </div>
+      </div>
+      <div class="hero-right">
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h3>Daily Fresh</h3>
+        <p>Everything baked each morning.</p>
+      </div>
+      <div class="feature">
+        <h3>Free Pickup</h3>
+        <p>Fast pickup available.</p>
+      </div>
+      <div class="feature">
+        <h3>Quality Ingredients</h3>
+        <p>Only best organic ingredients.</p>
+      </div>
+    </section>
+
+    <section class="preview">
+      <h2>Popular Picks</h2>
+      <div class="preview-grid" id="preview-grid">
+        <!-- JS will fill few items preview from catalog -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Nanduu's Bakery • Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Put a few popular items in preview
+    const previewItems = ["Chocolate Cake","Blueberry Muffin","Butter Cookies","Red Velvet Slice","Sourdough Bread"];
+    const previewGrid = document.getElementById('preview-grid');
+    previewItems.forEach(name => {
+      const item = catalog.find(i => i.name === name);
+      if (item) {
+        previewGrid.innerHTML += `
+          <div class="card small-card">
+            <h4>${item.name}</h4>
+            <p>₹${item.price}</p>
+            <button onclick="addToCart('${item.name}', ${item.price})">Add</button>
+          </div>`;
+      }
+    });
+    updateCartCount();
+  </script>
+</body>
+</html>

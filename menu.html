@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Nanduu's Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🍰 Nanduu's Bakery</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link active">Menu</a>
+      <a href="cart.html" class="nav-link">Cart (<span id="cart-count-2">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-top">
+      <h1>Our Menu</h1>
+      <div class="menu-controls">
+        <input id="search" placeholder="Search items (e.g., cake, cookie)" oninput="renderMenu()" />
+        <select id="category" onchange="renderMenu()">
+          <option value="All">All Categories</option>
+          <option value="Cakes">Cakes</option>
+          <option value="Muffins">Muffins</option>
+          <option value="Cookies">Cookies</option>
+          <option value="Pastries">Pastries</option>
+          <option value="Bread">Bread</option>
+          <option value="Specials">Specials</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="menu-items" id="menu-grid">
+      <!-- JS render -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Nanduu's Bakery</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>renderMenu(); updateCartCount();</script>
+</body>
+</html>

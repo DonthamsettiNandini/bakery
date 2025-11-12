@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — Nanduu's Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🍰 Nanduu's Bakery</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="cart.html" class="nav-link active">Cart (<span id="cart-count-3">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="cart-main">
+    <h1>Your Cart</h1>
+    <div id="cart-container"></div>
+
+    <div class="cart-summary">
+      <div>
+        <h3>Subtotal</h3>
+        <p id="subtotal">₹0</p>
+      </div>
+      <div>
+        <h3>Delivery</h3>
+        <p id="delivery">₹30</p>
+      </div>
+      <div class="total">
+        <h2>Total</h2>
+        <h2 id="grandTotal">₹0</h2>
+      </div>
+      <div class="cart-actions">
+        <button class="outline" onclick="location.href='menu.html'">Continue Shopping</button>
+        <button onclick="goToPayment()">Proceed to Payment</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Nanduu's Bakery</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>loadCartPage(); updateCartCount();</script>
+</body>
+</html>
+

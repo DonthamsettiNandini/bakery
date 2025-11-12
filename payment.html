@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.payment-box {
+  background: white;
+  width: 420px;           /* increased width */
+  padding: 35px;          /* increased padding */
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.payment-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.payment-box select, 
+.payment-box button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.payment-box button {
+  background: #ff6f61;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.payment-box button:hover {
+  background: #ff3b2f;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Payment</h1>
+</header>
+
+<div class="payment-box">
+  <h2>Select Payment Method</h2>
+
+  <select>
+    <option>UPI</option>
+    <option>Cash on Delivery</option>
+    <option>Debit / Credit Card</option>
+  </select>
+
+  <button onclick="alert('Order Placed Successfully! 🎉')">
+    Place Order
+  </button>
+</div>
+
+</body>
+</html>

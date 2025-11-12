@@ -1,0 +1,145 @@
+:root{
+  --bg: #fff5f2;
+  --accent: #ff8b6b;
+  --accent-2: #ffbfa0;
+  --brown: #a34d23;
+  --card-bg: #ffffff;
+  --muted: #666;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:#222;
+}
+
+/* Header */
+.site-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 20px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.brand{font-weight:700;font-size:20px}
+.nav .nav-link{margin-left:14px;color:white;text-decoration:none;font-weight:600}
+.nav .nav-link.active{text-decoration:underline}
+
+/* Hero */
+.hero{
+  display:flex;
+  gap:30px;
+  padding:40px 20px;
+  align-items:center;
+  justify-content:space-between;
+}
+.hero-left{flex:1;max-width:55%}
+.hero-left h1{font-size:38px;margin-bottom:10px;color:var(--brown)}
+.hero-left p{color:var(--muted);margin-bottom:16px}
+.hero-right img{width:320px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.12)}
+
+/* Buttons */
+button{
+  background:var(--accent);
+  color:white;
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+button.outline{
+  background:transparent;color:var(--brown);border:2px solid white;margin-left:8px
+}
+.hero-actions button{margin-right:8px}
+
+/* Features */
+.features{display:flex;gap:20px;padding:20px;justify-content:center}
+.feature{background:var(--card-bg);padding:18px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.06);width:200px;text-align:center}
+
+/* Menu top */
+.menu-top{padding:20px;display:flex;align-items:center;justify-content:space-between}
+.menu-controls{display:flex;gap:12px;align-items:center}
+.menu-controls input, .menu-controls select{padding:10px;border-radius:8px;border:1px solid #eee}
+
+/* Menu grid */
+.menu-items{
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
+
+/* Card */
+.card{
+  background:var(--card-bg);
+  border-radius:12px;
+  padding:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+  text-align:center;
+}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.card h3{margin:10px 0 6px;color:var(--brown)}
+.card p{margin:6px 0;color:var(--muted)}
+.card button{margin-top:8px;width:100%}
+
+/* small card for preview */
+.small-card{padding:8px}
+.small-card img{height:100px;border-radius:8px}
+
+/* Cart page */
+.cart-main{display:flex;gap:24px;padding:20px;flex-wrap:wrap}
+#cart-container{flex:1;min-width:320px}
+.cart-item{
+  display:flex;align-items:center;gap:12px;background:var(--card-bg);padding:12px;border-radius:10px;margin-bottom:12px;box-shadow:0 4px 10px rgba(0,0,0,0.04)
+}
+.cart-item img{width:90px;height:70px;object-fit:cover;border-radius:8px}
+.qty-controls{display:flex;align-items:center;gap:8px}
+.qty-controls input{width:60px;padding:6px;border-radius:6px;border:1px solid #eee;text-align:center}
+
+/* Summary */
+.cart-summary{width:320px;background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.06)}
+.cart-summary .total{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.cart-actions{display:flex;gap:10px;margin-top:14px}
+
+/* Payment page */
+.payment-main{padding:20px;display:flex;justify-content:center}
+.payment-box{max-width:520px;background:var(--card-bg);padding:20px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.08);text-align:center}
+.pay-methods button{margin:8px;padding:10px 14px;border-radius:8px}
+
+/* QR */
+.qr{width:200px;height:200px;object-fit:cover;margin:10px auto;display:block}
+.success-msg{background:#e6fff0;padding:16px;border-radius:10px;margin-top:12px}
+
+/* Footer */
+.site-footer{padding:18px;text-align:center;background:transparent;color:var(--muted);margin-top:20px}
+
+/* Responsive small */
+@media (max-width:800px){
+  .hero{flex-direction:column;text-align:center}
+  .hero-right img{width:260px}
+  .menu-controls{flex-direction:column}
+  .cart-summary{width:100%}
+}
+.no-img-box {
+  width: 100%;
+  height: 150px;
+  background: #ffcccb;
+  border-radius: 8px;
+  font-size: 40px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.no-img-box.small {
+  width: 80px;
+  height: 80px;
+  font-size: 28px;
+}
